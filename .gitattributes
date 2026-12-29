@@ -1,0 +1,4 @@
+# Generated: GitHub collapses these in pull request diffs.
+.tack/default.nix linguist-generated
+.tack/pins.lock.json linguist-generated
+flake.lock linguist-generated
