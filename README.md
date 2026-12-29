@@ -27,6 +27,9 @@ apt install libexif-dev libiptcdata0-dev
 brew install libexif libiptcdata
 ```
 
+With Nix, `nix build` gives the static library, its Swift module and the C
+modules it imports, and `nix flake check` runs the tests.
+
 ## Use
 
 ```swift
