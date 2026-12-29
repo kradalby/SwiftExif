@@ -1,0 +1,9 @@
+[tack]
+type = "flake"
+recomposable = true
+
+[shorturls]
+gh = "github:{path}"
+
+[inputs.nixpkgs]
+url = "gh:NixOS/nixpkgs/nixpkgs-unstable"
